@@ -22,6 +22,8 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
+          # Pinned: the Android Gradle setup (Gradle 8.14, AGP 8.11) matches Flutter 3.38.
+          flutter-version: 3.38.x
           cache: true
 
       - name: Flutter version
